@@ -1,5 +1,7 @@
 # Kingdom Hearts Birth by Sleep HD – Undub giapponese (PS3)
 
+**Italiano** · [English](README.en.md)
+
 Il codice con cui ho rimesso **voci, labiale e regia giapponesi** nella versione europea PS3 di
 *Birth by Sleep Final Mix* (Kingdom Hearts HD 2.5 ReMIX), **tenendo i testi italiani** e le altre
 lingue europee.
