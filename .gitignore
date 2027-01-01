@@ -1,0 +1,23 @@
+# Nessun file del gioco deve finire nel repository
+*.mself
+*.sdat
+*.exa
+*.ctd
+*.scd
+*.pam
+*.ead
+*.at3
+*.bin
+*.dat
+*.pkg
+*.iso
+*.self
+*.sprx
+EBOOT*
+PARAM.SFO
+europeo/
+scene_nuove/
+sdat_*/
+risultato/
+__pycache__/
+*.pyc
