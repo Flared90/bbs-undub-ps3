@@ -21,3 +21,9 @@ sdat_*/
 risultato/
 __pycache__/
 *.pyc
+repacker/*.exe
+*.pdb
+.vs/
+bin/
+obj/
+newbbs.*
